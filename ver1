@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login - Family Tree</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="login-box">
+    <h2>Family Tree Login</h2>
+    <form onsubmit="return login(event)">
+      <label for="username">Username</label>
+      <input type="text" id="username" required>
+
+      <label for="password">Password</label>
+      <input type="password" id="password" required>
+
+      <button type="submit">Login</button>
+    </form>
+    <p id="error-msg" class="error"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Family Tree</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body onload="checkLogin()">
+
+  <h1>Family Tree</h1>
+  <button onclick="logout()">Logout</button>
+
+  <div class="tree">
+    <ul>
+      <li>
+        <a href="john.html">John Doe</a>
+        <ul>
+          <li>
+            <a href="michael.html">Michael Doe</a>
+            <ul>
+              <li><a href="sarah.html">Sarah Doe</a></li>
+              <li><a href="kevin.html">Kevin Doe</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="anna.html">Anna Doe</a>
+          </li>
+        </ul>
+      </li>
+    </ul>
+  </div>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>John Doe</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body onload="checkLogin()">
+  <div class="person-page">
+    <h2>John Doe</h2>
+    <p><strong>Date of Birth:</strong> Jan 1, 1960</p>
+    <p><strong>Birth Place:</strong> New York, USA</p>
+    <p><strong>Current Residence:</strong> Boston, MA</p>
+    <p><strong>Previous Addresses:</strong> Chicago, IL; Miami, FL</p>
+    <p><strong>Spouse:</strong> Jane Doe</p>
+    <p><strong>Children:</strong> Michael Doe, Anna Doe</p>
+    <p><strong>Favorite Things:</strong> Fishing, Jazz Music, Gardening</p>
+    <p><strong>Best Friend:</strong> Robert Smith</p>
+
+    <a class="back-link" href="index.html">← Back to Family Tree</a>
+  </div>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Anna Doe</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body onload="checkLogin()">
+  <div class="person-page">
+    <h2>Anna Doe</h2>
+    <p><strong>Date of Birth:</strong> June 12, 1992</p>
+    <p><strong>Birth Place:</strong> Boston, MA</p>
+    <p><strong>Current Residence:</strong> Seattle, WA</p>
+    <p><strong>Previous Addresses:</strong> Denver, CO</p>
+    <p><strong>Spouse:</strong> Not Married</p>
+    <p><strong>Children:</strong> None</p>
+    <p><strong>Favorite Things:</strong> Hiking, Painting, Indie Music</p>
+    <p><strong>Best Friend:</strong> Emily Clark</p>
+
+    <a class="back-link" href="index.html">← Back to Family Tree</a>
+  </div>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Michael Doe</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body onload="checkLogin()">
+  <div class="person-page">
+    <h2>Michael Doe</h2>
+    <p><strong>Date of Birth:</strong> March 18, 1988</p>
+    <p><strong>Birth Place:</strong> New York, NY</p>
+    <p><strong>Current Residence:</strong> San Francisco, CA</p>
+    <p><strong>Previous Addresses:</strong> Austin, TX</p>
+    <p><strong>Spouse:</strong> Laura Doe</p>
+    <p><strong>Children:</strong> Sarah Doe, Kevin Doe</p>
+    <p><strong>Favorite Things:</strong> Tech Gadgets, Running, Coffee</p>
+    <p><strong>Best Friend:</strong> David Johnson</p>
+
+    <a class="back-link" href="index.html">← Back to Family Tree</a>
+  </div>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sarah Doe</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body onload="checkLogin()">
+  <div class="person-page">
+    <h2>Sarah Doe</h2>
+    <p><strong>Date of Birth:</strong> August 20, 2015</p>
+    <p><strong>Birth Place:</strong> San Francisco, CA</p>
+    <p><strong>Current Residence:</strong> San Francisco, CA</p>
+    <p><strong>Previous Addresses:</strong> None</p>
+    <p><strong>Spouse:</strong> N/A</p>
+    <p><strong>Children:</strong> None</p>
+    <p><strong>Favorite Things:</strong> Drawing, Dogs, Ice Cream</p>
+    <p><strong>Best Friend:</strong> Mia Hernandez</p>
+
+    <a class="back-link" href="index.html">← Back to Family Tree</a>
+  </div>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Kevin Doe</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body onload="checkLogin()">
+  <div class="person-page">
+    <h2>Kevin Doe</h2>
+    <p><strong>Date of Birth:</strong> November 2, 2018</p>
+    <p><strong>Birth Place:</strong> San Francisco, CA</p>
+    <p><strong>Current Residence:</strong> San Francisco, CA</p>
+    <p><strong>Previous Addresses:</strong> None</p>
+    <p><strong>Spouse:</strong> N/A</p>
+    <p><strong>Children:</strong> None</p>
+    <p><strong>Favorite Things:</strong> Cars, Dinosaurs, Lego</p>
+    <p><strong>Best Friend:</strong> Oliver Chen</p>
+
+    <a class="back-link" href="index.html">← Back to Family Tree</a>
+  </div>
+</body>
+</html>
